@@ -273,3 +273,21 @@ node --check webui/static/app.js
 ## 🔗 Friend Links
 
 - 🐧 [**LinuxDO**](https://linux.do) — A community for tech enthusiasts
+
+
+## Quick Start
+
+Get reg-factory up and running in under 5 minutes:
+
+```bash
+# Clone
+git clone https://github.com/RaphaelRegniery/reg-factory.git && cd reg-factory
+
+# Build
+./mvnw package -DskipTests
+
+# Run
+java -jar target/reg-factory.jar
+```
+
+Open http://localhost:8080 in your browser. Done!
